@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0f0d14">
+<title>Saurabh Bhardwaj — Game Developer & 3D Artist</title>
+<meta name="description" content="Portfolio of Saurabh Bhardwaj, Unity game developer and Blender 3D artist. Game jam projects, game-ready models, UVs and hand-painted textures.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f0d14;--panel:#16131f;--text:#f0eef5;--muted:#9b94a8;--line:#2d2638;--accent:#a855f7;--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,Arial,sans-serif;line-height:1.55}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+nav{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-weight:800;letter-spacing:-.06em;font-size:20px}.brand span{color:var(--accent)}.navlinks{display:flex;gap:30px;color:var(--muted);font-size:12px;font-family:'DM Mono',monospace;text-transform:uppercase;letter-spacing:.08em}.navlinks a:hover,.textlink:hover{color:var(--accent)}
+.hero{min-height:650px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:50px;padding:90px 0 100px;position:relative}.eyebrow,.mono{font-family:'DM Mono',monospace;text-transform:uppercase;letter-spacing:.12em;font-size:11px;color:var(--accent)}.eyebrow:before{content:"";display:inline-block;width:24px;height:1px;background:var(--accent);vertical-align:middle;margin-right:12px}
+h1{font-size:clamp(58px,8.3vw,112px);line-height:.91;letter-spacing:-.09em;margin:26px 0 28px;font-weight:800}h1 .outline{color:transparent;-webkit-text-stroke:1px #756b85}.intro{font-size:17px;color:#b8b1c4;max-width:540px;line-height:1.8}.actions{display:flex;gap:13px;margin-top:34px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:12px;padding:14px 19px;border:1px solid var(--line);font-size:12px;font-weight:700;transition:.25s}.btn.primary{background:var(--accent);color:#ffffff;border-color:var(--accent)}.btn:hover{transform:translateY(-3px);border-color:var(--accent)}.hero-art{height:400px;position:relative;display:grid;place-items:center}.orb{width:min(330px,80%);aspect-ratio:1;border:1px solid #413752;border-radius:50%;position:relative;display:grid;place-items:center;animation:float 7s ease-in-out infinite}.orb:before,.orb:after{content:"";position:absolute;border:1px solid #2e263b;border-radius:50%;inset:22px}.orb:after{inset:54px;border-color:#583e75}.core{width:130px;height:130px;background:var(--accent);border-radius:34% 66% 57% 43% / 44% 39% 61% 56%;transform:rotate(-28deg);box-shadow:0 0 90px #a855f740;animation:morph 9s ease-in-out infinite}.orbit-label{position:absolute;font:11px 'DM Mono';color:var(--muted)}.orbit-label.one{top:30px;right:0}.orbit-label.two{bottom:42px;left:-10px}.scroll{position:absolute;bottom:35px;left:0;color:var(--muted);font:10px 'DM Mono';letter-spacing:.15em}
+@keyframes float{50%{transform:translateY(-13px) rotate(4deg)}}@keyframes morph{50%{border-radius:62% 38% 35% 65% / 56% 61% 39% 44%;transform:rotate(25deg) scale(.92)}}
+section{padding:95px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:38px}.section-head h2{font-size:clamp(34px,5vw,56px);letter-spacing:-.07em;line-height:1;margin:12px 0 0}.section-note{color:var(--muted);font-size:12px;max-width:250px;text-align:right}
+.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{background:var(--panel);border:1px solid var(--line);overflow:hidden;transition:transform .3s,border-color .3s}.project:hover{transform:translateY(-5px);border-color:#7c3aed}.project-visual{height:260px;position:relative;overflow:hidden;background:#1e1929}.project-visual img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s ease}.project:hover .project-visual img{transform:scale(1.06)}.project-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(to top,#0f0d1488 0%,transparent 45%);pointer-events:none}.project-info{padding:23px}.project-top{display:flex;justify-content:space-between;gap:15px;align-items:center}.project h3{font-size:22px;letter-spacing:-.05em;margin:0}.tag{font:10px 'DM Mono';color:var(--accent);border:1px solid #523b6e;padding:6px 8px;white-space:nowrap}.project p{color:var(--muted);font-size:13px;line-height:1.7;min-height:46px}.project-foot{display:flex;justify-content:space-between;align-items:center;margin-top:20px;font:10px 'DM Mono';text-transform:uppercase;letter-spacing:.08em}.textlink{color:var(--accent)}
+.skills{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line)}.skill{padding:25px 22px;min-height:160px;border-right:1px solid var(--line)}.skill:last-child{border:0}.skill .num{font:11px 'DM Mono';color:var(--accent)}.skill h3{font-size:18px;margin:25px 0 8px;letter-spacing:-.04em}.skill p{font-size:12px;color:var(--muted);margin:0;line-height:1.7}
+.art-panel{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.art-graphic{min-height:340px;background:#161221;border:1px solid var(--line);position:relative;overflow:hidden;display:grid;place-items:center}.art-graphic .cube{width:150px;height:150px;background:linear-gradient(135deg,#c084fc,#6b21a8);transform:rotateX(55deg) rotateZ(45deg);box-shadow:30px 30px 0 #9333ea55,60px 60px 0 #9333ea22}.art-graphic:before{content:"UV / BAKE / PAINT";position:absolute;top:20px;left:22px;font:10px 'DM Mono';color:var(--muted);letter-spacing:.15em}.art-graphic:after{content:"BLENDER STUDIES";position:absolute;bottom:20px;right:22px;font:10px 'DM Mono';color:var(--accent);letter-spacing:.15em}.art-copy h2{font-size:clamp(36px,5vw,58px);line-height:1;letter-spacing:-.07em;margin:12px 0 20px}.art-copy p{color:var(--muted);font-size:14px;line-height:1.8}.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}.chip{border:1px solid var(--line);padding:8px 10px;color:#c3bbd1;font:10px 'DM Mono'}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}.about-grid h2{font-size:clamp(36px,5vw,58px);letter-spacing:-.07em;line-height:1;margin:12px 0}.about-grid p{color:var(--muted);font-size:14px;line-height:1.9}.about-list{border-top:1px solid var(--line)}.about-row{display:flex;justify-content:space-between;padding:17px 0;border-bottom:1px solid var(--line);font-size:13px}.about-row span:last-child{color:var(--muted);font-family:'DM Mono';font-size:11px}
+.contact{padding:100px 0 75px;text-align:center}.contact h2{font-size:clamp(48px,8vw,92px);line-height:.95;letter-spacing:-.09em;margin:18px auto 25px;max-width:850px}.contact p{color:var(--muted);font-size:14px}.contact .actions{justify-content:center}.contact-email{color:var(--accent);font-family:'DM Mono';font-size:13px}
+footer{border-top:1px solid var(--line);padding:22px 0;display:flex;justify-content:space-between;color:var(--muted);font:10px 'DM Mono';text-transform:uppercase;letter-spacing:.08em}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:760px){.wrap{width:min(100% - 34px,var(--max))}nav{height:68px}.navlinks{gap:13px;font-size:9px}.hero{grid-template-columns:1fr;padding:75px 0 85px;gap:15px;min-height:auto}.hero-art{height:270px}.orb{width:230px}.core{width:95px;height:95px}.scroll{display:none}.project-grid{grid-template-columns:1fr}.project-visual{height:220px}.skills{grid-template-columns:repeat(2,1fr)}.skill:nth-child(2){border-right:0}.skill:nth-child(-n+2){border-bottom:1px solid var(--line)}.art-panel,.about-grid{grid-template-columns:1fr;gap:30px}.art-graphic{min-height:270px}.section-head{align-items:start;gap:15px;flex-direction:column}.section-note{text-align:left}.about-grid{gap:25px}section{padding:72px 0}footer{gap:15px;flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="brand" href="#top">SAURABH<span>.</span></a><div class="navlinks"><a href="#work">Work</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact ↗</a></div></nav>
+<main id="top">
+<header class="hero">
+<div class="hero-copy">
+<div class="eyebrow">Game Developer · 3D Artist</div>
+<h1>BUILDING<br><span class="outline">WORLDS</span><br>TO PLAY.</h1>
+<p class="intro">I'm Saurabh Bhardwaj, a game developer and 3D artist who enjoys turning ideas into playable experiences, and shaping the worlds, props and details inside them.</p>
+<div class="actions"><a class="btn primary" href="#work">EXPLORE MY WORK <span>↘</span></a><a class="btn" href="mailto:Saurabhbhardwaj406@gmail.com">LET'S TALK ↗</a></div>
+</div>
+<div class="hero-art" aria-label="Abstract animated 3D-inspired graphic"><div class="orb"><div class="core"></div></div><span class="orbit-label one">UNITY / BLENDER</span><span class="orbit-label two">IDEA → ITERATION → PLAY</span></div>
+<div class="scroll">SCROLL TO EXPLORE ↓</div>
+</header>
+
+<section id="work">
+<div class="section-head reveal"><div><div class="eyebrow">Selected projects / 01</div><h2>GAME WORK</h2></div><div class="section-note">A selection of game jam projects and collaborative development work.</div></div>
+<div class="project-grid">
+<article class="project reveal"><div class="project-visual"><img src="zfvXDo.png" alt="Fix the Light game cover"></div><div class="project-info"><div class="project-top"><h3>Fix the Light</h3><span class="tag">GAME JAM</span></div><p>A physics-and-platforming challenge about stacking furniture, balancing and climbing to fix a broken light.</p><div class="project-foot"><span>Game development · 2026</span><a class="textlink" href="https://mythmaker656.itch.io/fix-the-game" target="_blank" rel="noreferrer">PLAY / VIEW ↗</a></div></div></article>
+<article class="project reveal"><div class="project-visual"><img src="YMq0H4.jpg" alt="Scrap Escape game screenshot"></div><div class="project-info"><div class="project-top"><h3>Scrap Escape</h3><span class="tag">GAME JAM</span></div><p>A stealth-and-puzzle game built around Indian jugaad, scavenging junk and crafting a way out of a magical scrapyard.</p><div class="project-foot"><span>Game development · 2025</span><a class="textlink" href="https://saurabh-bhardwaj.itch.io/key-of-scarp" target="_blank" rel="noreferrer">PLAY / VIEW ↗</a></div></div></article>
+<article class="project reveal"><div class="project-visual"><img src="867a7af8-d4f8-4581-9a13-7eb2268000ec.jpg" alt="Pange Baaz game screenshot"></div><div class="project-info"><div class="project-top"><h3>Pange Baaz</h3><span class="tag">GAME JAM</span></div><p>MP Game Udaan collaborative game jam submission. Open the project page for the game, team and event details.</p><div class="project-foot"><span>Game jam project</span><a class="textlink" href="https://www.indieconnect.in/game-jams/mp-game-udaan-mtr6ilw1/submissions/d23dbc83-1aed-4dae-8fc0-12945c71d98d" target="_blank" rel="noreferrer">VIEW PROJECT ↗</a></div></div></article>
+<article class="project reveal"><div class="project-visual"><img src="Um4h91.jpg" alt="Onna Yatai game screenshot"></div><div class="project-info"><div class="project-top"><h3>Onna Yatai</h3><span class="tag">3D ART</span></div><p>A retro-styled psychological horror food-stall simulation. Contributed as a 3D artist on this collaborative project.</p><div class="project-foot"><span>3D art · 2026</span><a class="textlink" href="https://sharisharrr.itch.io/onnayatai" target="_blank" rel="noreferrer">PLAY / VIEW ↗</a></div></div></article>
+</div>
+</section>
+
+<section id="skills">
+<div class="section-head reveal"><div><div class="eyebrow">What I work with / 02</div><h2>SKILL SET</h2></div><div class="section-note">The tools and craft I bring into a project.</div></div>
+<div class="skills reveal">
+<div class="skill"><div class="num">01 / ENGINE</div><h3>Unity</h3><p>Gameplay development, prototyping, game systems and basic VFX workflows.</p></div>
+<div class="skill"><div class="num">02 / 3D</div><h3>Blender</h3><p>3D modeling, hard-surface and game-ready asset workflows.</p></div>
+<div class="skill"><div class="num">03 / SURFACING</div><h3>UV & Texturing</h3><p>UV mapping, material setup and hand-painted texturing.</p></div>
+<div class="skill"><div class="num">04 / REAL-TIME</div><h3>Game Art</h3><p>Preparing 3D assets for real-time use and exploring VFX in Unity.</p></div>
+</div>
+</section>
+
+<section id="art">
+<div class="art-panel">
+<div class="art-graphic reveal"><div class="cube"></div></div>
+<div class="art-copy reveal"><div class="eyebrow">Art direction / 03</div><h2>MODELED.<br>UNWRAPPED.<br>HAND-PAINTED.</h2><p>I create 3D assets in Blender, from modeling and UV mapping to texturing. I enjoy hand-painted surfaces and building assets that feel at home in a game world.</p><div class="chips"><span class="chip">BLENDER</span><span class="chip">3D MODELING</span><span class="chip">UV MAPPING</span><span class="chip">HAND-PAINTED TEXTURES</span><span class="chip">UNITY VFX</span></div><a class="btn" href="https://www.instagram.com/saurabh.bhardwaj__/" target="_blank" rel="noreferrer">VIEW 3D ART ON INSTAGRAM ↗</a></div>
+</div>
+</section>
+
+<section id="about">
+<div class="about-grid">
+<div class="reveal"><div class="eyebrow">A little about me / 04</div><h2>CURIOUS BY<br>DEFAULT.</h2><p>I'm Saurabh, a game development student who likes working across both sides of making games: building how they play and creating the 3D assets that give them a visual identity. Game jams have helped me learn to collaborate, experiment and bring ideas to life under a deadline.</p></div>
+<div class="about-list reveal"><div class="about-row"><span>Primary engine</span><span>UNITY</span></div><div class="about-row"><span>3D software</span><span>BLENDER</span></div><div class="about-row"><span>Focus</span><span>GAMEPLAY + GAME ART</span></div><div class="about-row"><span>Currently exploring</span><span>REAL-TIME VFX</span></div><div class="about-row"><span>Open to</span><span>COLLABORATIONS</span></div></div>
+</div>
+</section>
+
+<section class="contact" id="contact"><div class="eyebrow">Have a project in mind?</div><h2>LET'S MAKE<br><span class="outline">SOMETHING PLAYABLE.</span></h2><p>For collaborations, game jams or opportunities, feel free to reach out.</p><div class="actions"><a class="btn primary" href="mailto:Saurabhbhardwaj406@gmail.com">EMAIL ME ↗</a><a class="btn" href="https://www.instagram.com/saurabh.bhardwaj__/" target="_blank" rel="noreferrer">INSTAGRAM ↗</a><a class="btn" href="https://saurabh-bhardwaj.itch.io/" target="_blank" rel="noreferrer">ITCH.IO ↗</a></div><p class="contact-email">Saurabhbhardwaj406@gmail.com</p></section>
+</main>
+<footer><span>© 2027 SAURABH BHARDWAJ</span><span>MADE WITH CURIOSITY + UNITY OF PURPOSE</span><a href="#top" class="textlink">BACK TO TOP ↑</a></footer>
+</div>
+<script>
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
