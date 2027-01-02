@@ -18,19 +18,20 @@ h1{font-family:var(--pixel);font-size:clamp(30px,4.5vw,56px);line-height:1.3;let
 @keyframes float{50%{transform:translateY(-13px) rotate(4deg)}}@keyframes morph{50%{border-radius:62% 38% 35% 65% / 56% 61% 39% 44%;transform:rotate(25deg) scale(.92)}}
 section{padding:95px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:38px}.section-head h2{font-family:var(--pixel);font-size:clamp(22px,3vw,34px);letter-spacing:0;line-height:1.35;margin:14px 0 0;font-weight:400}.section-note{color:var(--muted);font-size:12px;max-width:250px;text-align:right}
 .project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{background:var(--panel);border:1px solid var(--line);overflow:hidden;transition:transform .3s,border-color .3s}.project:hover{transform:translateY(-5px);border-color:#7c3aed}.project-visual{height:260px;position:relative;overflow:hidden;background:#1e1929}.project-visual img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s ease}.project:hover .project-visual img{transform:scale(1.06)}.project-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(to top,#0f0d1488 0%,transparent 45%);pointer-events:none}.project-info{padding:23px}.project-top{display:flex;justify-content:space-between;gap:15px;align-items:center}.project h3{font-family:var(--pixel);font-size:14px;letter-spacing:.01em;margin:0;line-height:1.4;font-weight:400}.tag{font-family:var(--pixel-ui);font-size:15px;color:var(--accent);border:1px solid #523b6e;padding:2px 8px;white-space:nowrap;letter-spacing:.06em}.project p{color:var(--muted);font-size:13px;line-height:1.7;min-height:46px}.project-foot{display:flex;justify-content:space-between;align-items:center;margin-top:20px;font-family:var(--pixel-ui);font-size:16px;text-transform:uppercase;letter-spacing:.06em}.textlink{color:var(--accent)}
+.vfx-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.vfx-card{background:var(--panel);border:1px solid var(--line);overflow:hidden;transition:transform .3s,border-color .3s}.vfx-card:hover{transform:translateY(-5px);border-color:#7c3aed}.vfx-video{width:100%;aspect-ratio:16/9;background:#0a0810;display:block;object-fit:cover}.vfx-info{padding:20px 23px}.vfx-info .project-top{margin-bottom:8px}.vfx-info h3{font-family:var(--pixel);font-size:13px;margin:0;line-height:1.4;font-weight:400}.vfx-info p{color:var(--muted);font-size:13px;line-height:1.7;margin:0}
 .skills{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line)}.skill{padding:25px 22px;min-height:160px;border-right:1px solid var(--line)}.skill:last-child{border:0}.skill .num{font-family:var(--pixel-ui);font-size:16px;color:var(--accent);letter-spacing:.06em}.skill h3{font-family:var(--pixel);font-size:13px;margin:25px 0 12px;line-height:1.4;font-weight:400}.skill p{font-size:12px;color:var(--muted);margin:0;line-height:1.7}
 .art-panel{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.art-graphic{min-height:340px;background:#161221;border:1px solid var(--line);position:relative;overflow:hidden;display:grid;place-items:center}.art-graphic .cube{width:150px;height:150px;background:linear-gradient(135deg,#c084fc,#6b21a8);transform:rotateX(55deg) rotateZ(45deg);box-shadow:30px 30px 0 #9333ea55,60px 60px 0 #9333ea22}.art-graphic:before{content:"UV / BAKE / PAINT";position:absolute;top:20px;left:22px;font-family:var(--pixel-ui);font-size:16px;color:var(--muted);letter-spacing:.12em}.art-graphic:after{content:"BLENDER STUDIES";position:absolute;bottom:20px;right:22px;font-family:var(--pixel-ui);font-size:16px;color:var(--accent);letter-spacing:.12em}.art-copy h2{font-family:var(--pixel);font-size:clamp(20px,2.8vw,32px);line-height:1.4;letter-spacing:0;margin:14px 0 20px;font-weight:400}.art-copy p{color:var(--muted);font-size:14px;line-height:1.8}.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}.chip{border:1px solid var(--line);padding:4px 10px;color:#c3bbd1;font-family:var(--pixel-ui);font-size:16px;letter-spacing:.06em}
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}.about-grid h2{font-family:var(--pixel);font-size:clamp(20px,2.8vw,32px);letter-spacing:0;line-height:1.4;margin:14px 0;font-weight:400}.about-grid p{color:var(--muted);font-size:14px;line-height:1.9}.about-list{border-top:1px solid var(--line)}.about-row{display:flex;justify-content:space-between;padding:17px 0;border-bottom:1px solid var(--line);font-size:13px}.about-row span:last-child{color:var(--muted);font-family:var(--pixel-ui);font-size:17px;letter-spacing:.06em}
 .contact{padding:100px 0 75px;text-align:center}.contact h2{font-family:var(--pixel);font-size:clamp(24px,4vw,44px);line-height:1.4;letter-spacing:0;margin:18px auto 25px;max-width:850px;font-weight:400}.contact p{color:var(--muted);font-size:14px}.contact .actions{justify-content:center}.contact-email{color:var(--accent);font-family:var(--pixel-ui);font-size:22px;letter-spacing:.06em}
 footer{border-top:1px solid var(--line);padding:22px 0;display:flex;justify-content:space-between;color:var(--muted);font-family:var(--pixel-ui);font-size:16px;text-transform:uppercase;letter-spacing:.08em}
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
-@media(max-width:760px){.wrap{width:min(100% - 34px,var(--max))}nav{height:68px}.brand{font-size:12px}.navlinks{gap:13px;font-size:14px}.hero{grid-template-columns:1fr;padding:75px 0 85px;gap:15px;min-height:auto}.hero-art{height:270px}.orb{width:230px}.core{width:95px;height:95px}.scroll{display:none}.project-grid{grid-template-columns:1fr}.project-visual{height:220px}.skills{grid-template-columns:repeat(2,1fr)}.skill:nth-child(2){border-right:0}.skill:nth-child(-n+2){border-bottom:1px solid var(--line)}.art-panel,.about-grid{grid-template-columns:1fr;gap:30px}.art-graphic{min-height:270px}.section-head{align-items:start;gap:15px;flex-direction:column}.section-note{text-align:left}.about-grid{gap:25px}section{padding:72px 0}footer{gap:15px;flex-wrap:wrap}}
+@media(max-width:760px){.wrap{width:min(100% - 34px,var(--max))}nav{height:68px}.brand{font-size:12px}.navlinks{gap:13px;font-size:14px}.hero{grid-template-columns:1fr;padding:75px 0 85px;gap:15px;min-height:auto}.hero-art{height:270px}.orb{width:230px}.core{width:95px;height:95px}.scroll{display:none}.project-grid,.vfx-grid{grid-template-columns:1fr}.project-visual{height:220px}.skills{grid-template-columns:repeat(2,1fr)}.skill:nth-child(2){border-right:0}.skill:nth-child(-n+2){border-bottom:1px solid var(--line)}.art-panel,.about-grid{grid-template-columns:1fr;gap:30px}.art-graphic{min-height:270px}.section-head{align-items:start;gap:15px;flex-direction:column}.section-note{text-align:left}.about-grid{gap:25px}section{padding:72px 0}footer{gap:15px;flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 <div class="wrap">
-<nav><a class="brand" href="#top">SAURABH<span>.</span></a><div class="navlinks"><a href="#work">Work</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact ↗</a></div></nav>
+<nav><a class="brand" href="#top">SAURABH<span>.</span></a><div class="navlinks"><a href="#work">Work</a><a href="#skills">Skills</a><a href="#vfx">VFX</a><a href="#about">About</a><a href="#contact">Contact ↗</a></div></nav>
 <main id="top">
 <header class="hero">
 <div class="hero-copy">
@@ -70,9 +71,36 @@ footer{border-top:1px solid var(--line);padding:22px 0;display:flex;justify-cont
 </div>
 </section>
 
+<section id="vfx">
+<div class="section-head reveal">
+<div><div class="eyebrow">Real-time VFX / 04</div><h2>UNITY VFX</h2></div>
+<div class="section-note">Stylized particle systems, custom shaders and editor breakdowns in Unity.</div>
+</div>
+<div class="vfx-grid">
+<article class="vfx-card reveal">
+<video class="vfx-video" controls muted loop playsinline preload="metadata">
+<source src="video_1.mp4" type="video/mp4">
+</video>
+<div class="vfx-info">
+<div class="project-top"><h3>Fox Spirit Tornado</h3><span class="tag">GAME VIEW</span></div>
+<p>Stylized swirling vortex VFX with orbiting fox spirits, sakura petals, glowing ground ring and burst dissipation.</p>
+</div>
+</article>
+<article class="vfx-card reveal">
+<video class="vfx-video" controls muted loop playsinline preload="metadata">
+<source src="video_2.mp4" type="video/mp4">
+</video>
+<div class="vfx-info">
+<div class="project-top"><h3>VFX Editor Breakdown</h3><span class="tag">UNITY</span></div>
+<p>Behind-the-scenes look inside Unity showing the particle hierarchy, beam layers, materials and real-time tweaking.</p>
+</div>
+</article>
+</div>
+</section>
+
 <section id="about">
 <div class="about-grid">
-<div class="reveal"><div class="eyebrow">A little about me / 04</div><h2>CURIOUS BY<br>DEFAULT.</h2><p>I'm Saurabh, a game development student who likes working across both sides of making games: building how they play and creating the 3D assets that give them a visual identity. Game jams have helped me learn to collaborate, experiment and bring ideas to life under a deadline.</p></div>
+<div class="reveal"><div class="eyebrow">A little about me / 05</div><h2>CURIOUS BY<br>DEFAULT.</h2><p>I'm Saurabh, a game development student who likes working across both sides of making games: building how they play and creating the 3D assets that give them a visual identity. Game jams have helped me learn to collaborate, experiment and bring ideas to life under a deadline.</p></div>
 <div class="about-list reveal"><div class="about-row"><span>Primary engine</span><span>UNITY</span></div><div class="about-row"><span>3D software</span><span>BLENDER</span></div><div class="about-row"><span>Focus</span><span>GAMEPLAY + GAME ART</span></div><div class="about-row"><span>Currently exploring</span><span>REAL-TIME VFX</span></div><div class="about-row"><span>Open to</span><span>COLLABORATIONS</span></div></div>
 </div>
 </section>
